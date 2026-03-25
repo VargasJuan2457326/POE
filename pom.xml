@@ -36,7 +36,7 @@
                 <artifactId>javafx-maven-plugin</artifactId>
                 <version>0.0.4</version>
                 <configuration>
-                    <mainClass>co.edu.uvpalmira.fpoo.pfoe.s05.javafx.vargas.juan.App</mainClass>
+                    <mainClass>co.edu.uvpalmira.pfoe.s05.javafx.vargas.juan.App</mainClass>
                 </configuration>
                 <executions>
                     <execution>

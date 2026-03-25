@@ -1,4 +1,4 @@
-package co.edu.uvpalmira.fpoo.pfoe.s05.javafx.vargas.juan;
+package co.edu.uvpalmira.pfoe.s05.javafx.vargas.juan;
 
 import java.io.IOException;
 import javafx.fxml.FXML;
